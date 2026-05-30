@@ -1,0 +1,26 @@
+# ── 비밀값/개인정보 보호 (절대 커밋 금지) ──────────────────────────────
+# Claude Code 인증 토큰/설정 (보통 $HOME 에 생기지만 안전망으로 무시)
+.claude/
+.claude.json
+.claude.json.backup
+.config/anthropic/
+*.pem
+*.key
+.env
+.env.*
+!.env.example
+
+# 셸/자격증명 흔적
+.bash_history
+.netrc
+
+# ── OS / 에디터 잡파일 ─────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+*.swp
+*~
+
+# ── 런타임/빌드 산출물 ─────────────────────────────────────────────────
+node_modules/
+npm-debug.log*
+*.log
